@@ -1,3 +1,4 @@
-# Bayesian Preference
+# Bayesian Monday Preference
 
-This project explores Bayesian inference on a problem where 20 people are surveyed and 12 report preferring Monday. [file:41] Using both a discrete grid prior and continuous Beta priors, the notebook computes the posterior distribution for the true preference rate, key summaries like MAP, \(P(\theta > 0.5)\), and a 95% credible interval, and visualizes how different priors affect the posterior. 
+Brief notebook exploring Bayesian inference on a small survey where 20 people are asked whether they prefer Monday and 12 answer “yes”. The notebook uses both a discrete grid prior and continuous Beta priors to estimate the true preference rate and visualize posterior beliefs
+
